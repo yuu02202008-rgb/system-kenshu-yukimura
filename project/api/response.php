@@ -33,7 +33,7 @@ function readJsonBody(): array
     $rawBody = file_get_contents('php://input');
     $decoded = json_decode($rawBody === false ? '' : $rawBody);
 
-    if (json_last_error() !== JSON_ERROR_NONE || !$decoded instanceof stdClass) {
+    if (json_last_error() !== JSON_ERROR_NONE || !($decoded instanceof stdClass)) {
         jsonResponse(['error' => 'Request body must be a valid JSON object.'], 400);
     }
 
