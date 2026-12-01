@@ -1,4 +1,4 @@
-# Book Library — 第1〜7週
+# Book Library — 第1〜8週
 
 PHP 8.3 / Apache / MySQL 8 と JavaScript ES modules の学習用アプリ。
 本の取得・追加・編集・削除をAPI経由でDBへ保存し、タイトル・著者で検索できます。
@@ -54,6 +54,7 @@ yearは0〜9999の整数。更新で省略した項目は現在値を維持し�
 - `project/index.php`と`.htaccess`: URLとHTTPメソッドの振り分け。
 - `project/config/db.php`: 環境変数からPDO接続。API内のSQLはプリペアドステートメント。
 - `week-01`〜`week-06/tasks`: 各週の独立した練習・説明メモ。
+- `week-08/tasks/README.md`: 最終起動・デモ手順。
 - 第1週フォーム: `docker compose exec -d webserver php -S 0.0.0.0:8001 -t /workspace/week-01/tasks` → http://localhost:8001/post-form.php
 - 第5週Fetch課題: `week-05/tasks/README.md`参照。
 - 第6週コンフリクト: `bash week-06/tasks/conflict-demo.sh`（一時リポジトリ内のみ）。
@@ -68,3 +69,8 @@ HTTPテストは第1週フォームの開発サーバーも必要です。利用
 
 提出状況は `training-progress/`。チームメイトのレビュー・mainへのマージは未完了として扱います。
 TailwindはCDNを使用するため見た目の読み込みにネット接続が必要です。この学習用アプリに公開サービス用の認証・権限制御はありません。
+
+## 第8週 — 最終仕上げ
+
+画面・API・データベースをつないだBook Libraryの最終確認手順は `week-08/tasks/README.md` にあります。
+実ブラウザーでのスマホ幅確認と、メンター立ち会いのデモは手元で行ってください。PRのレビューとmainへのマージはチームで進めます。
